@@ -1,0 +1,370 @@
+<!– http://ayseyenibagci.com/ –> 
+<!– https://ayse.lovestoblog.com/  ->
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sosyal Medya Yönetimi</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            overflow-x: hidden; 
+            position: relative;
+            min-height: 100vh; 
+            display: flex;
+            flex-direction: column; 
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://i.hizliresim.com/hqr7mpb.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            opacity: 0.5; 
+            z-index: -1; 
+        }
+        .logo-img {
+            height: 50px;
+            margin-right: 10px;
+            vertical-align: middle;
+            border-radius: 5px;
+        }
+        nav .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #800000;
+            text-transform: uppercase;
+        }
+        .top-bar {
+            background-color: rgb(4, 4, 4); 
+            text-align: center;
+            padding: 10px 20px;
+        }
+        
+        .top-bar p {
+            color: white !important; 
+            font-size: 20px;
+        }
+        
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <p>ayseyenibagci</p>
+            <div class="social-icons">
+                <a href="#"><i class="icon-facebook"></i></a>
+                <a href="#"><i class="icon-twitter"></i></a>
+                <a href="#"><i class="icon-instagram"></i></a>
+                <a href="#"><i class="icon-linkedin"></i></a>
+            </div>
+        </div>
+        <button id="dark-mode-toggle" class="dark-mode-toggle">🌙 Koyu Mod</button>
+            <nav>
+                <div class="logo">
+                    <img src="https://i.hizliresim.com/bo9uxou.jpeg" alt="Logo" class="logo-img">
+                    SOSYAL MEDYA YÖNETİMİ
+                </div>
+                <button class="mobile-menu-toggle" id="hamburger-menu">☰</button>
+                <nav>
+                    <ul class="menu mobile-menu">
+                        <li>
+                            <button class="menu-button" data-section="anasayfa">
+                                <img src="https://i.hizliresim.com/27re769.png" alt="ANASAYFA" class="menu-icon"> Anasayfa
+                            </button>
+                        </li>
+                        <li>
+                            <button class="menu-button" data-section="hizmetlerimiz">
+                                <img src="https://i.hizliresim.com/pygu1y3.png" alt="HİZMETLER" class="menu-icon"> Hizmetlerimiz
+                            </button>
+                        </li>
+                        <li>
+                            <button class="menu-button" data-section="bilgi">
+                                <img src="https://i.hizliresim.com/8akftd6.png" alt="BİLGİ" class="menu-icon"> Bilgi
+                            </button>
+                        </li>
+                        <li>
+                            <button class="menu-button" data-section="iletisim">
+                                <img src="https://i.hizliresim.com/pjjhwbf.jpeg" alt="İLETİŞİM" class="menu-icon"> İletişim
+                            </button>
+                        </li>
+                        <li>
+                            <button class="menu-button" data-section="auth-login">
+                                <img src="https://i.hizliresim.com/ahrodwh.png" alt="GİRİŞ YAP" class="menu-icon"> Giriş Yap
+                            </button>
+                        </li>
+                        <li>
+                            <button class="menu-button" data-section="auth-register">
+                                <img src="https://i.hizliresim.com/iq1s1me.png" alt="KAYIT OL" class="menu-icon"> Kayıt Ol
+                            </button>
+                        </li>
+                    </ul>
+                </nav>  
+            </nav>
+</header>
+
+<section id="pop-up-section" class="hidden">
+    <div class="pop-up">
+        <h2>ÖZEL TEKLİF!</h2>
+        <p>İlk 3 ay kullanıma %50 indirim!!!</p>
+        <button id="closePopUp">Kapat</button>
+    </div>
+</section>
+
+<section id="anasayfa" class="content-section">
+    <div class="hero-content">
+        <h1>SOSYAL MEDYADA GÜÇLENİN!</h1>
+        <p>Markanızı büyütmek için profesyonel sosyal medya yönetimi ve içerik üretimi hizmeti sunuyoruz.</p>
+        <button class="cta-button">Hemen Başlayın</button>
+    </div> 
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="https://i.hizliresim.com/kipbreq.png" alt="Sosyal Medya Stratejisi" class="slideshow-image">
+                <div class="caption">Sosyal Medya Stratejisi</div>
+            </div>
+            <div class="slide fade">
+                <img src="https://i.hizliresim.com/ghhovrv.png"alt="İcerik Yönetimi" class="slideshow-image">
+                <div class="caption">İçerik Yönetimi</div>
+            </div>
+            <div class="slide fade">
+                <img src="https://i.hizliresim.com/i7lrug7.png" alt="Reklam Yönetimi" class="slideshow-image">
+                <div class="caption">Reklam Yönetimi</div>
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </section>
+    
+    <section id="auth-login" class="content-section hidden">
+        <h2>Giriş Yap</h2>
+        <form class="auth-form">
+            <label for="login-email">E-posta:</label>
+            <input type="email" id="login-email" placeholder="E-posta adresinizi giriniz" required>
+            
+            <label for="login-password">Şifre:</label>
+            <input type="password" id="login-password" placeholder="Şifrenizi giriniz" required>
+            
+            <button type="submit" class="auth-button">Giriş Yap</button>
+            <a href="#" id="forgot-password" class="forgot-password-link">Şifremi Unuttum</a>
+        </form>
+    </section>
+    
+
+<section id="auth-register" class="content-section hidden">
+    <h2>Kayıt Ol</h2>
+    <form class="auth-form">
+        <label for="register-name">Ad Soyad:</label>
+        <input type="text" id="register-name" placeholder="Adınızı ve soyadınızı giriniz" required>
+        
+        <label for="register-email">E-posta:</label>
+        <input type="email" id="register-email" placeholder="E-posta adresinizi giriniz" required>
+        
+        <label for="register-password">Şifre:</label>
+        <input type="password" id="register-password" placeholder="Şifrenizi oluşturun" required>
+        
+        <button type="submit" class="auth-button">Kayıt Ol</button>
+    </form>
+</section>
+
+    <section id="hizmetlerimiz" class="content-section hidden">
+      <h1>HİZMETLERİMİZ</h1>
+      <div class="service-box">
+          <div>
+              <img src="https://i.hizliresim.com/bjgupt2.png"alt="Sosyal Medya Danismanligi" class="service-image">
+              <h3>SOSYAL MEDYA DANIŞMANLIĞI</h3>
+              <p>Markanız için doğru stratejiyi belirliyoruz.</p>
+          </div>
+          <div>
+              <img src="https://i.hizliresim.com/ond6dh6.png" alt="İcerik Yönetimi" class="service-image">
+              <h3>İÇERİK YÖNETİMİ</h3>
+              <p>Profesyonel içeriklerle dikkat çeken bir marka yaratıyoruz.</p>
+          </div>
+          <div>
+              <img src="https://i.hizliresim.com/hgcakhg.png" alt="Reklam Yönetimi" class="service-image">
+              <h3>REKLAM YÖNETİMİ</h3>
+              <p>Etkili reklam kampanyaları ile kitlenizi büyütüyoruz.</p>
+          </div>
+      </div>
+  </section>
+  
+  <section id="bilgi" class="content-section hidden">
+    <h1>SOSYAL MEDYA & İÇERİK & TAKİPÇİ</h1>
+    
+    <h3>Sosyal Medya Nedir?</h3>
+    <p>Sosyal medya, insanların internet üzerinden bilgi paylaşımı, iletişim ve etkileşim kurduğu dijital platformlardır.</p>
+    
+    <h3>Sosyal Medya Uygulamaları Nelerdir?</h3>
+    <img src="https://i.hizliresim.com/1al8zfx.png" alt="Sosyal Medya Uygulamalari" class="info-image">
+    <p>Instagram, Facebook, X, TikTok, YouTube vb. uygulamalar sosyal medya uygulamalarıdır.</p>
+    
+    <h3>Peki Sosyal Medya Uygulamaları Ne İşe Yarar?</h3>
+    <img src="https://i.hizliresim.com/c63qtol.png"alt="Sosyal Medya Kullanımlari" class="info-image">
+    <p>Sosyal medya uygulamaları birçok amaç için kullanılır. Örneğin iletişim, paylaşım (fotoğraf, video, fikir vb.), bilgi edinme, reklam ve pazarlama gibi birçok amacı mevcuttur.</p>
+
+    <h3> Sosyal Medyada İçerik Üretmenin Faydaları Nelerdir ve Hangi İçerikler Üretilebilir ?</h3>
+    <img src="https://i.hizliresim.com/rp6u5rm.png"alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Sosyal medyada içerik üretmek, kişisel veya profesyonel markanızı geliştirerek gelir elde etmenize, bilgi paylaşmanıza, etkileşim kurmanıza ve hedef kitlenize ulaşmanıza olanak tanır.</p>
+    <p>Sosyal medyada içerik türleri, metin, görsel, video, ses, etkileşimli, eğitici ve trend odaklı içerikler olarak çeşitlenip bilgi paylaşımı, eğlence, etkileşim ve eğitim amaçlarına hizmet eder.</p>
+
+    <h3>Başarılı İçerik Üretimi İçin İpuçları</h3>
+    <p>Hedef kitlenizi tanıyın ve onların ilgisini çekecek kaliteli içerikler üretin.</p>
+    <p>Tutarlı ve düzenli paylaşım yaparak kitlenizi büyütün.</p>
+    <p>Etkili başlıklar ve açıklamalar kullanarak mesajınızı net bir şekilde iletin.</p>
+    <p>Paylaşım zamanlamasını analiz ederek içeriklerinizi doğru zamanlarda yayınlayın.</p>
+
+
+    <h3>Sosyal Medya Algoritmaları Nasıl Çalışır?</h3>
+    <img src="https://i.hizliresim.com/k0xzva7.png"alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Instagram, TikTok ve YouTube gibi platformlar, etkileşim oranlarına göre içeriklerin görünürlüğünü artırır.</p>
+    <p> Daha fazla beğeni, paylaşım ve yorum alan içerikler algoritma tarafından öne çıkarılır. </p>
+    <p>Bunun için izleyicilerin ilgisini çekecek içerikler üretmek önemlidir.</p>
+
+    <h3>Performans Analizi Nasıl Yapılır?</h3>
+    <p>Sosyal medya platformlarının sunduğu istatistik araçlarını kullanarak içeriklerinizin performansını ölçebilirsiniz. </p>
+    <p> Hangi tür içeriklerin daha fazla beğeni veya paylaşım aldığını analiz ederek stratejinizi bu doğrultuda geliştirin. </p>
+    <p>Ayrıca Google Analytics gibi araçları da kullanabilirsiniz.</p>
+
+    <h3>Reklam ve Sponsorlu İçerikler</h3>
+    <img src="https://i.hizliresim.com/ppy065j.png"alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Reklam kampanyaları ve sponsorlu içerikler, sosyal medya hesaplarınızı büyütmek için etkili yöntemlerdir.</p>
+    <p>Özellikle Instagram ve Facebook Ads gibi araçlarla hedef kitlenize ulaşabilirsiniz.</p>
+    <p> Sponsorlu içeriklerle markalarla iş birliği yaparak gelir elde etme şansı da yakalayabilirsiniz.</p>
+
+    <h3>Etkileşim Artırma Teknikleri</h3>
+    <p>Takipçilerinizle iletişim kurmak için onların sorularına yanıt verin, anketler ve oylamalar düzenleyin.</p>
+    <p>Ayrıca yorumlara cevap vererek kullanıcılarınızla samimi bir bağ oluşturabilirsiniz.</p>
+    <p>Takipçi etkileşimini artırmak için etkinlik, çekiliş ve yarışmalar düzenleyebiliriz. Bu etkinlikler, takipçilerin ilgisini çekmek ve etkileşimlerini artırmak için etkili yöntemlerdir.</p>
+    <p>Ödüller ve teşvikler sunarak daha fazla katılım sağlayabiliriz.</p>
+    <p>Takipçilerinizin analizini yaparak onlarla daha etkili iletişim kurabiliriz. Takipçi analizleri, kitlenizin demografik bilgilerini ve etkileşimlerini anlamanıza yardımcı olur.</p>
+    <p>Bu verileri kullanarak, onların ihtiyaçlarına ve ilgi alanlarına göre özelleştirilmiş içerikler oluşturabiliriz.</p>
+    <p>Etkili hashtag kullanımı ve trendleri yakalayabiliriz. Hashtag'ler, içeriklerinizin daha geniş kitlelere ulaşmasını sağlar.</p>
+    <p>Popüler ve trend olan hashtag'leri kullanarak, içeriklerinizin daha fazla kişi tarafından görülmesini ve etkileşim almasını sağlayabiliriz.</p>
+
+    <h3>Sosyal Medyada Güvenlik ve Gizlilik</h3>
+    <img src="https://i.hizliresim.com/68mtlsh.png"alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Sosyal medya hesaplarınızı güçlü şifrelerle koruyun ve iki faktörlü kimlik doğrulamayı etkinleştirin.</p>
+    <p> Gizlilik ayarlarını düzenleyerek kişisel bilgilerinizi koruyabilir, şüpheli bağlantılardan ve dolandırıcılardan kaçınabilirsiniz.</p>
+
+    <h3>İçerik ve Takipçi İçin Sosyal Medya Hesabımızı Etkin Kullanmalıyız. Bir instagram hesabı inceleyelim.</h3>
+    <img src="https://i.hizliresim.com/b3xbl59.png"alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Sosyal medya hesaplarımızı kullanırken profil fotoğrafı açı ve kalite açısından özenli olmalıdır. </p>
+    <p>Biyografimiz karışık olmamalıdır. Görseldeki gibi olabilir. Yaşanan şehir ve okuyor olmakta olduğu bölüm ve üniversite adı kendisini tanıtmak amaçlı yeterlidir.</p>
+    <p>Görseldeki hesap açık hesaptır. Eğer içerik üreterek kitlemizi büyütmek istiyorsak hesabımızın açık olması gereklidir.</p>
+    <p>Profesyonel hesaba geçiş yaparak da istatistiklerimizi görebiliriz.</p>
+
+    <h3>Hesabın içeriğini inceleyelim...</h3>
+    <img src="https://i.hizliresim.com/q9am63a.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Bu hesapta arkadaşlık ilişkisi, doğa ve kişinin kendi fotoğrafları yer almaktadır.</p>
+    <p>Biz bu hesaptan farklı olarak içerik konusunda kararımızı verdikten sonra haftada en az 3-4 tane içerik paylaşabilir daha çok kitleye ulaşabiliriz.</p>
+    <p>Story paylaşımlarımız da fazla olmalıdır.</p>
+
+    <h3>Hedef Kitleye Nasıl Ulaşabiliriz Ya Da Takipçimizi Nasıl Arttırabiliriz ?</h3>
+    <img src="https://i.hizliresim.com/mnsmm88.png" alt="Sosyal Medya Kullanimlari" class="info-image" width="500" height="auto">
+    <p>İçeriğimizi özenli hazırladıktan sonra paylaşmadan önce sosyal medyada kalitesinin düşmemesi için gerekli ayarları yapabiliriz</p>
+    <p>Gerekli olan hastag tagları kullanabiliriz.</p>
+    <p>Ve en önemlisi konum eklemeliyiz.İki görsel arasındaki etkileşim farkından konumun ne kadar istatistik açısından önemli olduğunu görebiliriz.</p>
+    <p>İlk görselde konum bilgisi mevcut değil ikinci görselde mevcuttur. Göründüğü üzere konum ekleyince daha fazla kişinin önüne içerğimiz düşüyor.</p>
+
+    <h3>Sosyal Medya Pazarlama Stratejileri</h3>
+    <img src="https://i.hizliresim.com/3h3tq8c.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Markanızın tanıtımını yaparak farkındalık yaratabiliriz. Bu, sosyal medya üzerinden düzenli ve dikkat çekici içerikler paylaşarak, markanızın bilinirliğini artırmayı hedefler.</p>
+    <p>Ayrıca, kampanyalar düzenleyerek, marka bilinirliğini arttırabiliriz.</p>
+    <p>Influencer'lar ile işbirlikleri yaparak geniş kitlelere ulaşabiliriz. Doğru influencer'ları seçerek markanızın itibarını ve güvenilirliğini artırabiliriz.</p>
+    <p>Influencer'lar, büyük takipçi kitlelerine sahip oldukları için markanızın mesajını hızlı bir şekilde yaymanıza yardımcı olabilir.</p>
+    <p>Doğru hedef kitleyi belirleyip onlara yönelik içerik üretebiliriz.</p>
+    <p>Hedef kitle analizi yaparak, kitlenizin demografik özelliklerini, ilgi alanlarını ve davranışlarını anlamak, onlara yönelik etkili içerik stratejileri geliştirmemize olanak tanır.</p>
+
+    <h3>İçerik Oluşturma Araçları</h3>
+    <img src="https://i.hizliresim.com/520bi0n.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Canva, Photoshop gibi görsel tasarım araçlarını kullanarak daha güzel ve profesyonel sonuçlar elde edebiliriz.</p>
+    <p>Bu araçlar, sosyal medya postlarından, banner'lara kadar geniş bir yelpazede kaliteli içerikler oluşturmanıza yardımcı olur.</p>
+    <p>Adobe Premiere, Final Cut Pro gibi video düzenleme programları ile videolarımızı özenli hale getirebiliriz.</p>
+    <p>Profesyonel video düzenleme araçları, videolarınıza efektler eklemenize, renk düzenlemesi yapmanıza ve genel kalitesini artırmanıza olanak sağlar.</p>
+    <p>Buffer, Hootsuite gibi araçlarla içerik planlama ve zamanlama yöntemlerini kullanabiliriz. </p>
+    <p>Bu araçlar, içeriklerinizi önceden planlayıp zamanlayarak düzenli bir paylaşım takvimi oluşturmanıza yardımcı olur.</p>
+    <p>Böylece, kitlenizle sürekli iletişimde kalabilirsiniz.</p>
+
+    <h3>Sosyal Medya Trendleri ve Yenilikler</h3>
+    <img src="https://i.hizliresim.com/nkznkko.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Popüler olan ve gelecekte popüler olabilecek yeni sosyal medya platformları ve trendlerini takip etmeliyiz.</p>
+    <p>Trendler ve yenilikler, içerik stratejilerinizi güncel tutmanın yanı sıra kitlenizin ilgisini çekmenizi sağlar.</p>
+    <p>Sosyal medyanın geleceği ve gelişmesi beklenen alanlar hakkında tahmin yürüterek içerik üretebiliriz.</p>
+    <p>Gelecekteki trendleri ve teknolojileri öngörerek, stratejilerinizi bu yönde şekillendirebiliriz.</p>
+
+    <h3>Sosyal Medyada Kriz Yönetimi</h3>
+    <img src="https://i.hizliresim.com/mourjhu.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Olası kriz durumlarında sakin kalarak sosyal medya uzmanlarından destek alabiliriz.</p>
+    <p>Kriz anlarında hızlı ve etkili bir iletişim stratejisi geliştirmek, markanızın itibarını korumanıza yardımcı olur.</p>
+
+    <h3>Etkili Video İçeriği Oluşturma</h3>
+    <p>Videolar, sosyal medyada yüksek etkileşim sağlayan içerik türlerindendir.</p>
+    <p>Kısa ve öz videolar, izleyicilerin dikkatini çekmek için idealdir.</p>
+
+    <h3>Canlı Yayın Stratejileri</h3>
+    <p>Canlı yayınlar, takipçilerinizle anlık etkileşim kurmanın harika bir yoludur.</p>
+    <p>Yayın öncesi ve sonrası planlama yaparak, canlı yayınlarınızı daha etkili hale getirebiliriz.</p>
+
+    <h3>İçerik Geri Bildirimi ve Analiz</h3>
+    <img src="https://i.hizliresim.com/twhnkpb.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+    <p>Takipçilerinizden geri bildirim alarak, içeriklerinizi onların istek ve ihtiyaçlarına göre optimize edebiliriz. Böyle de etkileşim oranlarınız artacaktır.</p>
+
+
+    <h3>Bizimle birlikte uzmanlar yardımı ile istediğiniz sonuçları alabilirsiniz.. </h3>
+    <img src="https://i.hizliresim.com/8drl1j8.png" alt="Sosyal Medya Kullanimlari" class="info-image">
+
+    <p>Profilinizi İyileştireceğiz</p>
+    <p>Sosyal Medya İçin Takvim Oluşturacağız</p>
+    <p>Stratejinizi Değerlendireceğiz</p>
+    <p>İyi Çalışan Hesaplardan İlham Alacağız</p>
+    <p>Sosyal Medya Denetimi Yapacağız</p>
+    <p>Kitleniz Hakkında Her Şeyi Öğreneceğiz</p>
+    <p>Hedeflerinize Uygun Pazarlama Hedefleri Seçeceğiz</p>
+    <p>Rakiplerinizi Öğreneceğiz</p>
+   
+</section>
+
+<section id="iletisim" class="content-section hidden">
+    <h2>İletişim</h2>
+    <p>Detaylı bilgi ve iş birliği için bizimle iletişime geçin.</p>
+    <form class="contact-form">
+        <label for="name">Ad Soyad:</label>
+        <input type="text" id="name" name="name" placeholder="Adınızı ve soyadınızı giriniz" required>
+
+        <label for="email">E-posta:</label>
+        <input type="email" id="email" name="email" placeholder="E-posta adresinizi giriniz" required>
+
+        <label for="subject">Konu:</label>
+        <select id="subject" name="subject" required>
+            <option value="soru">Soru</option>
+            <option value="oneriler">Öneri</option>
+            <option value="isbirligi">İş Birliği</option>
+        </select>
+
+        <label for="message">Mesaj:</label>
+        <textarea id="message" name="message" placeholder="Mesajınızı buraya yazınız..." rows="5" required></textarea>
+
+        <button type="submit" class="contact-button">Gönder</button>
+    </form>
+
+</section>
+    <script src="script.js"></script>
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sosyal Medya Yönetimi | Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>
